@@ -1,7 +1,3 @@
-
-
-
-
 # General
 1. Paperswithcode (Papers and codes).  https://paperswithcode.com/task/multi-objective-reinforcement-learning
 
@@ -24,3 +20,8 @@
 1. Multiobjective Reinforcement Learning: A Comprehensive Overview (2015). https://sci-hub.se/http://dx.doi.org/10.1109/TSMC.2014.2358639
 2. A PRACTICAL GUIDE TO MULTI-OBJECTIVE REINFORCEMENT LEARNING AND PLANNING (2021). https://arxiv.org/pdf/2103.09568
 3. Multi-Objective Reinforcement Learning Based on Decomposition: A Taxonomy and Framework (2024). https://arxiv.org/pdf/2311.12495
+
+# Courses
+1. Deep Reinforcement Learning Course. HuggingFace. https://huggingface.co/learn/deep-rl-course/unit0/introduction?fw=pt
+2. Reinforcement Learning Specialization. Coursera. https://www.coursera.org/specializations/reinforcement-learning
+3. Introduction to Reinforcement Learning. Google DeepMind. https://www.youtube.com/playlist?list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ
